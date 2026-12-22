@@ -1,0 +1,61 @@
+{
+    "fecha_extraccion": "2026-12-22T01:12:19.292294-03:00",
+    "fuente": "https://mindicador.cl/api/utm/2026",
+    "datos": {
+        "version": "1.7.0",
+        "autor": "mindicador.cl",
+        "codigo": "utm",
+        "nombre": "Unidad Tributaria Mensual (UTM)",
+        "unidad_medida": "Pesos",
+        "serie": [
+            {
+                "fecha": "2026-12-01T03:00:00.000Z",
+                "valor": 72802
+            },
+            {
+                "fecha": "2026-11-01T03:00:00.000Z",
+                "valor": 72440
+            },
+            {
+                "fecha": "2026-10-01T03:00:00.000Z",
+                "valor": 72151
+            },
+            {
+                "fecha": "2026-09-01T04:00:00.000Z",
+                "valor": 71721
+            },
+            {
+                "fecha": "2026-08-01T04:00:00.000Z",
+                "valor": 71649
+            },
+            {
+                "fecha": "2026-07-01T04:00:00.000Z",
+                "valor": 71649
+            },
+            {
+                "fecha": "2026-06-01T04:00:00.000Z",
+                "valor": 71506
+            },
+            {
+                "fecha": "2026-05-01T04:00:00.000Z",
+                "valor": 70588
+            },
+            {
+                "fecha": "2026-04-01T03:00:00.000Z",
+                "valor": 69889
+            },
+            {
+                "fecha": "2026-03-01T03:00:00.000Z",
+                "valor": 69889
+            },
+            {
+                "fecha": "2026-02-01T03:00:00.000Z",
+                "valor": 69611
+            },
+            {
+                "fecha": "2026-01-01T03:00:00.000Z",
+                "valor": 69751
+            }
+        ]
+    }
+}
